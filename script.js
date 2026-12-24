@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // MooVit Dashboard - Enhanced JavaScript
 document.addEventListener('DOMContentLoaded', function() {
     

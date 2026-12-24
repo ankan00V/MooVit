@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const ctx = document.getElementById('scheduleChart').getContext('2d');
 new Chart(ctx, {
   type: 'line',

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Shipments Management System
 class ShipmentManager {
   constructor() {

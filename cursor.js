@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const cursor = document.querySelector(".cursor");
 const circles = document.querySelectorAll(".circle");
 

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Enhanced Road Safety Website JavaScript
 
 // Welcome animation and initialization

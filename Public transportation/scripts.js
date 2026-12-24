@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // City coordinates for Madhya Pradesh transport network
 const cities = {
     bhopal: [23.2599, 77.4126],

@@ -1,5 +1,25 @@
 # MooVit
 
+**Created and developed by Ankan Ghosh**
+
+© 2026 Ankan Ghosh. All rights reserved.
+
+This repository is published for portfolio review, educational
+evaluation, and technical demonstration.
+
+Viewing this project does not grant permission to:
+- Claim this project or its implementation as your own.
+- Reproduce or redistribute its source code without permission.
+- Use substantial portions of the implementation in another
+  project without authorization.
+
+Original authorship and development history are documented
+through this repository's Git commit history.
+
+For permissions, contact the author.
+
+# MooVit
+
 MooVit is an AI-powered real-time object detection and voice-assist system designed to improve road safety and mobility—especially for visually impaired users, logistics operations, and vehicle drivers. It detects people, vehicles, traffic signals, animals, dangerous objects, and known faces. MooVit offers voice alerts for real-time navigation, shipment scheduling assistance, route optimization, and road safety awareness.
 
 🔗 Live site: https://moo-vit.vercel.app/

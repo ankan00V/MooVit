@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Enhanced Places Data - Keep some examples but allow custom additions
 const predefinedPlaces = [
   {

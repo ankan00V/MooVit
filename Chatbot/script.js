@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 document.addEventListener('DOMContentLoaded', () => {
     // DOM Elements
     const userInput = document.getElementById('user-input');
